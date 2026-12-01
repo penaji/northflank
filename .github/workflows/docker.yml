@@ -1,5 +1,7 @@
 name: docker
-
+permissions:
+  contents: read
+  packages: write
 # 只在 Actions 页面手动触发：push / tag / PR / 定时都不会自动构建或推送
 on:
   workflow_dispatch:
